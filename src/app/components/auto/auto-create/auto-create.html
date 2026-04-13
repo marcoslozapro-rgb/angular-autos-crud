@@ -1,0 +1,15 @@
+<div class="container mt-5">
+    <h2>Crear Auto</h2>
+
+    <form [formGroup]="autoForm" (ngSubmit)="onSubmit()">
+
+        <input class="form-control mb-2" placeholder="Marca" formControlName="marca">
+        <input class="form-control mb-2" placeholder="Modelo" formControlName="modelo">
+        <input class="form-control mb-2" type="number" formControlName="year">
+        <input class="form-control mb-2" placeholder="Color" formControlName="color">
+
+        <button class="btn btn-success">Guardar</button>
+        <button class="btn btn-secondary" type="button" (click)="onCancel()">Cancelar</button>
+
+    </form>
+</div>

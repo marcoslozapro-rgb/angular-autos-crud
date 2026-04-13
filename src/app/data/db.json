@@ -62,13 +62,43 @@
       "username": "thomas.m",
       "password": "password123",
       "role": "USER"
+    }
+  ],
+  "autos": [
+    {
+      "id": "1",
+      "marca": "Toyota",
+      "modelo": "Corolla",
+      "year": 2020,
+      "color": "azul"
     },
     {
-      "id": "QUMtSy33Yxs",
-      "fullname": "Felix Zelaya",
-      "username": "fazozela",
-      "password": "1234",
-      "role": "ADMIN"
+      "id": "2",
+      "marca": "keyton",
+      "modelo": "ex80",
+      "year": 2020,
+      "color": "blanco"
+    },
+    {
+      "id": "3",
+      "marca": "honda",
+      "modelo": "trett",
+      "year": 2020,
+      "color": "amarillo"
+    },
+    {
+      "marca": "foton",
+      "modelo": "ve",
+      "year": 2020,
+      "color": "blue",
+      "id": "4"
+    },
+    {
+      "marca": "volvo",
+      "modelo": "f12",
+      "year": 2020,
+      "color": "blamco",
+      "id": "5"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

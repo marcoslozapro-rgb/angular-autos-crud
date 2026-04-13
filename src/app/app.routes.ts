@@ -19,11 +19,7 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/dragonball-super/dragonball-super')
   },
   {
-    path: 'users',
-    loadChildren: () => import('./pages/user/user.routes'),
-  },
-  {
-    path: '**',
-    redirectTo: ''
+    path: 'autos',
+    loadChildren: () => import('./pages/auto/auto.routes')
   }
 ];

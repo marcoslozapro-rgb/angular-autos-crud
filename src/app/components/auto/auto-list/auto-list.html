@@ -1,0 +1,42 @@
+<h1 class="text-center my-4">Lista de Autos</h1>
+
+<div class="container text-end mb-3">
+    <button class="btn btn-primary" (click)="onAddAuto()">
+        Agregar Auto
+    </button>
+</div>
+
+<div class="container">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Marca</th>
+                <th>Modelo</th>
+                <th>Year</th>
+                <th>Color</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @for (auto of autos$ | async; track auto.id) {
+            <tr>
+                <td>{{ auto.id }}</td>
+                <td>{{ auto.marca }}</td>
+                <td>{{ auto.modelo }}</td>
+                <td>{{ auto.year }}</td>
+                <td>{{ auto.color }}</td>
+                <td>
+                    <button class="btn btn-warning btn-sm" (click)="onEditAuto(auto.id)">
+                        Editar
+                    </button>
+                    <button class="btn btn-danger btn-sm" (click)="onDeleteAuto(auto.id)">
+                        Eliminar
+                    </button>
+                </td>
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,15 @@
+<div class="container mt-5">
+    <h2>Editar Auto</h2>
+
+    <form [formGroup]="autoForm" (ngSubmit)="onSubmit()">
+
+        <input class="form-control mb-2" formControlName="marca">
+        <input class="form-control mb-2" formControlName="modelo">
+        <input class="form-control mb-2" type="number" formControlName="year">
+        <input class="form-control mb-2" formControlName="color">
+
+        <button class="btn btn-success">Actualizar</button>
+        <button class="btn btn-secondary" type="button" (click)="onCancel()">Cancelar</button>
+
+    </form>
+</div>
